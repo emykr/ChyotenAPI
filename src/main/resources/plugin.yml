@@ -1,0 +1,7 @@
+name: ChyotenAPI
+version: '1.0-SNAPSHOT'
+main: xyz.chyyo.api.ChyoAPI
+api-version: '1.20'
+prefix: BTN
+load: STARTUP
+authors: [ SecretStar_ ]
